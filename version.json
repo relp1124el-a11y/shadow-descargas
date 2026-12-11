@@ -1,11 +1,11 @@
 {
-  "versionCode": 383,
-  "versionName": "5.12.146",
+  "versionCode": 384,
+  "versionName": "5.12.147",
   "notas": "",
-  "apk": "https://github.com/relp1124el-a11y/shadow-descargas/releases/download/v5.12.146/SHADOW.apk",
-  "instalador": "https://github.com/relp1124el-a11y/shadow-descargas/releases/download/v5.12.146/INSTALAR_SHADOW.bat",
-  "sha256": "1a1429eb374bb1ef64ee53b72320ccde86c9b93651c822c51f0e206dcb421471",
+  "apk": "https://github.com/relp1124el-a11y/shadow-descargas/releases/download/v5.12.147/SHADOW.apk",
+  "instalador": "https://github.com/relp1124el-a11y/shadow-descargas/releases/download/v5.12.147/INSTALAR_SHADOW.bat",
+  "sha256": "7556e99f9e6641a07e0ef1fb91fddf68ca592b4722f4e26b17b0acc420c1f263",
   "porcentaje": 100,
   "modelos": [],
-  "commit": "11b00719a6ee27e01e26e63572ea70ce3333c1b1"
+  "commit": "d019dfd05c1af601e01df3726085f1da1fc17bfb"
 }
